@@ -1,0 +1,10 @@
+build/
+logs/
+*.log
+*.o
+*.a
+*.swp
+.vscode/
+.idea/
+.cache/
+compile_commands.json
